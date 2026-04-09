@@ -1,0 +1,22 @@
+name = "post-review-app"
+main = ".svelte-kit/cloudflare/_worker.js"
+compatibility_date = "2026-04-09"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = ".svelte-kit/cloudflare"
+binding = "STATIC_ASSETS"
+
+[vars]
+OPENAI_MODEL = "gpt-5.4"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "post-review-app"
+database_id = "replace-with-your-d1-database-id"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "ASSETS"
+bucket_name = "post-review-app-assets"
+preview_bucket_name = "post-review-app-assets-preview"

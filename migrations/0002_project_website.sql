@@ -1,0 +1,1 @@
+ALTER TABLE projects ADD COLUMN website_url TEXT NOT NULL DEFAULT '';
